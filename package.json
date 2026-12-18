@@ -2,6 +2,10 @@
   "type": "module",
   "scripts": {
     "start": "npx serve .",
-    "test": "node --test test/*.test.js"
+    "test": "node --test test/*.test.js",
+    "build": "vite build"
+  },
+  "devDependencies": {
+    "vite": "^8.4.4"
   }
 }
